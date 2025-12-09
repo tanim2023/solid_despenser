@@ -1,0 +1,11 @@
+../Core/Src/app_freertos.c:116:10:get_moving_average_adc	1
+../Core/Src/app_freertos.c:142:20:motor_stop	1
+../Core/Src/app_freertos.c:147:20:motor_fwd	1
+../Core/Src/app_freertos.c:152:20:motor_rev	1
+../Core/Src/app_freertos.c:157:20:wheel_stop	1
+../Core/Src/app_freertos.c:161:20:wheel_fwd	1
+../Core/Src/app_freertos.c:166:20:wheel_rev	1
+../Core/Src/app_freertos.c:178:6:MX_FREERTOS_Init	1
+../Core/Src/app_freertos.c:225:6:StartDefaultTask	1
+../Core/Src/app_freertos.c:261:6:ModbusTask_fn	2
+../Core/Src/app_freertos.c:287:6:StartDispense_task	18
